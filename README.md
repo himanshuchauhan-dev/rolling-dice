@@ -33,7 +33,7 @@ README.md
 
 ## ▶️ Live Demo
 
-https://your-live-demo-link.vercel.app
+https://himanshuchauhan-dev.github.io/rolling-dice/
 
 ## 📦 Installation
 
